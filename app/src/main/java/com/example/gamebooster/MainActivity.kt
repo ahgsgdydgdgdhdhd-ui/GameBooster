@@ -62,7 +62,7 @@ fun launch(ctx: Context, pkg: String) {
     ctx.packageManager.getLaunchIntentForPackage(pkg)?.let { ctx.startActivity(it) }
 }
 
-class MainActivity : ComponentAactivity() {
+class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent { MaterialTheme(colorScheme = darkColorScheme()) { Surface { Root() } } }
